@@ -1,1 +1,1 @@
-# FinanceTracker
+# FinanceTrackeris a Java-based application that helps users manage their personal finances efficiently. The system allows users to record their income and expenses, monitor their spending habits, and keep track of their financial activities in one place.
